@@ -1,0 +1,4 @@
+Method,Wins,Losses,Draws,Completed,Mean reward,Cutoffs,Win rate (%)
+Fixed Policy,8847,19439,1714,30000,-0.3530666666666667,0,29.49
+Q-Learning eps=0.0,12490,14686,2824,30000,-0.0732,0,41.63333333333333
+Q-Learning eps=0.2,12591,14682,2727,30000,-0.0697,0,41.97

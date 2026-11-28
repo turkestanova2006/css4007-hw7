@@ -1,0 +1,10 @@
+Seed,Games,Sweeps,Converged,Missing affected
+11,100,6,True,0
+11,1000,12,True,0
+11,10000,11,True,0
+22,100,6,True,0
+22,1000,10,True,0
+22,10000,11,True,0
+33,100,5,True,0
+33,1000,11,True,0
+33,10000,11,True,0

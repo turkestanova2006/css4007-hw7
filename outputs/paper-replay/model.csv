@@ -1,0 +1,7 @@
+state,action,next_state,count,mean_reward,probability
+A,1,B,2,0.0,0.6666666666666666
+A,1,END,1,-1.0,0.3333333333333333
+B,0,END,2,0.0,1.0
+C,1,D,1,0.0,1.0
+D,1,E,1,0.0,1.0
+E,0,END,1,0.0,1.0

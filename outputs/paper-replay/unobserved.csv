@@ -1,0 +1,6 @@
+state,action,status
+A,0,Unobserved
+B,1,Unobserved
+C,0,Unobserved
+D,0,Unobserved
+E,1,Unobserved
